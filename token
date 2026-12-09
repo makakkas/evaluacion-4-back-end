@@ -1,0 +1,10 @@
+fetch("http://127.0.0.1:8000/api/videojuegos/", {
+    headers: {
+        "Authorization": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2NTIxOTE0LCJpYXQiOjE3OTY1MjE2MTQsImp0aSI6IjBhN2I3OGM2Y2Q2MzQyMmQ4YTIxNTRlYjFjYjE5YWE1IiwidXNlcl9pZCI6IjEifQ.VV5sYzL5R8i71x3MFTGs0DhJMdFRfv4YAcpSK7UZ1pw"
+    }
+})
+.then(response => {
+    console.log("Estado:", response.status);
+    return response.json();
+})
+.then(data => console.log(data));
