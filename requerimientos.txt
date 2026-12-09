@@ -1,0 +1,14 @@
+pip install django djangorestframework djangorestframework-simplejwt pymysql pillow django-cors-headers
+
+python -m venv venv
+.\venv\Scripts\python.exe -m pip install django djangorestframework djangorestframework-simplejwt pymysql pillow django-cors-headers
+.\venv\Scripts\python.exe manage.py migrate
+.\venv\Scripts\python.exe manage.py createsuperuser
+
+
+Encender Backend Django (Terminal 1, en GameHub/):
+.\venv\Scripts\python.exe manage.py runserver
+
+react: 
+npm install
+npm run dev
